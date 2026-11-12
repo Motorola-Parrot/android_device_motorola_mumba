@@ -1,0 +1,11 @@
+[
+  {
+    "repository": "PixelOS-Devices/android_device_motorola_sm6450-common",
+    "target_path": "device/motorola/sm6450-common"
+  },
+  {
+    "remote": "gitlab",
+    "repository": "NoPrincessHere/proprietary_vendor_motorola_mumba",
+    "target_path": "vendor/motorola/mumba"
+  }
+]
