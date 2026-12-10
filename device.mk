@@ -51,6 +51,9 @@ TARGET_PERF_VARIANT := parrotlite
 # Power HAL
 $(call soong_config_set,qtipower,tap_to_wake_node,/sys/class/touchscreen/primary/gesture)
 
+# Secure element
+PRODUCT_PACKAGES += android.hardware.secure_element-service.thales
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)

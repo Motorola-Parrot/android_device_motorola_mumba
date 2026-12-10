@@ -393,11 +393,8 @@ vendor/usr/idc/uinput-fpc.idc
 vendor/usr/keylayout/uinput-fpc.kl
 
 # Secure element
-vendor/bin/hw/android.hardware.secure_element-service.thales
-vendor/etc/init/android.hardware.secure_element_gto.rc:vendor/etc/init/android.hardware.secure_element_thales.rc
 vendor/etc/libse-gto-hal.conf
 vendor/etc/permissions/android.hardware.opengles.aep.xml
-vendor/lib64/android.hardware.secure_element.thales.libse.so
 vendor/lib64/libextra-thales.so
 vendor/lib64/libnativecospatchkernel-thales.so
 vendor/lib64/libnativecosupdateapi-thales.so
